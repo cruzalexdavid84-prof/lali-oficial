@@ -1,0 +1,714 @@
+body {
+    background-image: url('../imagen/FondoLali.jpg');
+
+}
+
+main,
+header,
+footer {
+
+    background-color: rgba(192, 192, 192, 0.8);
+    /* background-color: #ecaafc;
+    background-color: #575557; */
+    /*  border: 5px white solid; */
+    width: 100%;
+    max-width: 1200px;
+    /* width: 1200px; */
+    /* Lo deje en 1200 de manera estandar */
+    margin-left: auto;
+    /* Esto afecta al contenedor, no al contenido */
+    margin-right: auto;
+    text-align: center;
+    align-items: center;
+
+}
+
+/* main {
+    width: 1100;
+} */
+
+/*TODO ESTO ES EL TITULO H1*/
+h1 {
+    margin: 0px;
+    /*border: 50px;*/
+    background-color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    font-size: xx-large;
+
+    /*COLOR FAVORITO: TURQUESA ROJO BLANCO NEGRO AZUL ROSA FUCSIA PURPURA.*/
+    text-shadow: -3px -3px 2px rgb(93, 193, 185),
+        -4px -4px 3px red,
+        -5px -5px 1px purple;
+}
+
+.corazon::before {
+    content: "\2665";
+    color: red;
+    margin: 5px;
+}
+
+.corazon::after {
+    content: "\2665";
+    color: red;
+    margin: 5px;
+}
+
+
+h2 {
+    background-color: white;
+    text-align: center;
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /*border: 1px yellow solid;*/
+}
+
+h3 {
+    text-align: center;
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /*border: 1px green solid;*/
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+main {
+    /* ACA HAY QUE CORREGIR ESTO VA A AFECTAR A TODOS O ESTA REPETIDO */
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: gainsboro;
+}
+
+div {
+    text-align: center;
+}
+
+/*ESTO ES PARA EL FOOTER y FUNCIONA OK*/
+
+footer {
+    border: 0px solid black;
+    /*background-color: white;*/
+    /*display: inline-block;*/
+
+}
+
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer div div {
+    display: inline-block;
+    text-align: center;
+    width: 500px;
+    max-width: 100%;
+}
+
+footer div div img {
+    /*width: 200px;*/
+    text-align: center;
+}
+
+/*
+footer div + ul{
+    display: inline-block;
+    overflow: auto;
+    border: 1px yellow solid;
+    background-color: blue;
+}*/
+
+/*
+ul li:first-child{
+    background-color: red;
+    color: green
+}*/
+
+/*Correccion del NAV*/
+
+nav {
+
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 5px;
+    padding: 5px;
+    /*border: 5px red solid;*/
+    justify-content: center;
+
+}
+
+nav ul {
+
+    display: flex;
+    align-items: center;
+    /*display: inline-block;*/
+    /*border: green;*/
+}
+
+nav ul li {
+
+    display: flex;
+    align-items: center;
+    /*text-align: right;*/
+    /*display: inline-block;*/
+    /*border: 1px yellow solid;*/
+    width: 100px;
+    height: 10px;
+    /*text-align:center;*/
+    padding: 20px;
+    margin: 10px;
+    justify-content: center;
+}
+
+nav ul li a {
+    border: transparent 1px solid;
+    /*text-align: center;
+    align-items: center;*/
+    /*display: flex;
+    text-align: center;
+    
+    align-items: center;*/
+}
+
+.seleccionado {
+    background-color: white;
+}
+
+/*PRUEBA2*/
+.prueba2 {
+    color: black;
+    /*border: 1px red solid;*/
+}
+
+/*Biografia ajuste*/
+.contenedorX {
+    column-count: 3;
+    border: 1px solid black;
+    column-rule: 2px dotted blue;
+    column-gap: 50px;
+    text-align: justify;
+    margin: 10px;
+    padding: 30px;
+    margin-top: 0px;
+}
+
+
+/*Biografia ajuste*/
+.contenedorX2 {
+    column-count: 2;
+    border: 1px solid black;
+    column-rule: 2px dotted blue;
+    column-gap: 50px;
+    text-align: justify;
+    margin: 10px;
+    padding: 30px;
+    margin-top: 0px;
+}
+
+#principal5 {
+    display: none;
+}
+
+.imagenes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0px 20px;
+}
+
+.imagenes figure {
+    width: calc(50% - 5px);
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.imagenes figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.imagenes figcaption {
+    text-align: center;
+}
+
+/* Fin de ajuste de imagenes */
+
+#video {
+    text-align: center;
+    border: 1px solid white;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+
+
+
+/**/
+
+.columnas {
+    display: inline-block;
+    justify-content: center;
+    text-align: center;
+    /*border: 1px red solid*/
+}
+
+
+.albumes {
+    display: inline-block;
+    width: 190px;
+    max-width: 100%;
+    text-align: center;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+
+
+.albumes img {
+    max-width: 100%;
+    height: auto;
+}
+
+.albumes ol,
+.Premios ol {
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+/* Para afectar iconos */
+#redes {
+    /* Aca lo aplique al padre */
+    display: flex;
+    gap: 20px;
+    padding-bottom: 10px;
+    text-align: center;
+    justify-content: center;
+
+}
+
+#redes li {
+    list-style-type: none;
+}
+
+#redes li a {
+    /* Con esto afecta al id redes */
+    display: inline-block;
+    background: url('../imagen/iconos/sprite.png');
+    width: 60px;
+    height: 60px;
+    font-size: 0px;
+    /* Esto oculta las letras, en caso de que desaparezca el css, las letras vuelven */
+    border-radius: 50%;
+    /* Esto le da forma a cada icono */
+}
+
+#redes #fb a {
+    background-position: -12px -12px;
+}
+
+#redes #fb a:hover {
+    background-position: -12px -96px;
+}
+
+#redes #tw a {
+    background-position: -684px -12px;
+
+}
+
+#redes #tw a:hover {
+    background-position: -684px -96px;
+}
+
+#redes #yt a {
+    background-position: -852px -12px;
+}
+
+#redes #yt a:hover {
+    background-position: -852px -96px;
+}
+
+
+
+
+/*Formulario  */
+.formulario {
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+.imagen_sorteo {
+    background-image: url('../imagen/imagen_form_2.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-position-y: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+
+.imagen_sorteo p {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+    margin: 0;
+}
+
+.formulario div {
+    margin: 10px;
+}
+
+.formulario div h2 {
+    text-align: center;
+}
+
+.formulario div div {
+    display: flex;
+    background-color: rgb(202, 205, 202, 0.5);
+    padding-left: 1%;
+    padding-right: 1%;
+    border-radius: 5%;
+}
+
+.formulario div div label {
+    width: 45%;
+    text-align: left;
+
+}
+
+.formulario div div input:not([type="radio"]) {
+    width: 50%;
+}
+
+.formulario div div p {
+    width: 50%;
+    text-align: left;
+    /* border: 1px solid black; */
+}
+
+/* Esto afecta al Radio */
+.seleccion_dia {
+    display: flex;
+    flex-direction: column;
+}
+
+.seleccion_dia input[type="radio"] {
+    width: auto;
+}
+
+.seleccion_dia label {
+    width: auto;
+    padding: 0px 15px 0px 5px;
+}
+
+.terminos {
+    display: flex;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+/* Esto soluciona lo del checkbox */
+.formulario .terminos label {
+    width: auto;
+    justify-content: center;
+    /* border: 1px solid blue; */
+    padding-right: 10px;
+    padding-left: 10px;
+    font-size: 0.9rem;
+}
+
+.formulario .terminos input[type="checkbox"] {
+    width: auto;
+    margin-left: 15px;
+}
+
+button {
+    width: 300px;
+    padding: 7px 30px;
+    margin-bottom: 5px;
+}
+
+
+.formulario .form_albumes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.formulario .form_albumes p {
+    width: 100%;
+    text-align: left;
+    margin: 0;
+}
+
+.formulario .form_albumes label {
+    width: auto;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.formulario .form_albumes input {
+    width: auto;
+    height: auto;
+    margin: 0;
+}
+
+/* Ajustes para archivo formulario */
+.formulario .form_archivo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 5px;
+}
+
+.formulario .form_archivo label {
+    width: 100%;
+}
+
+.formulario .form_archivo input {
+    width: 100%;
+    font-size: 0.9rem;
+}
+
+
+/* Pagina Gracias */
+
+.agradecimiento {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.agradecimiento img {
+    width: 50%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.agradecimiento h1 span {
+    color: red;
+}
+
+/* Nuevos ajustes  */
+
+#movimiento {
+    max-width: 100%;
+    height: auto;
+}
+
+iframe {
+    max-width: 100%;
+}
+
+
+
+
+/* RESPONSIVE */
+/* TABLET a continuacion */
+
+@media screen and (max-width: 800px) {
+
+    nav ul {
+        padding: 0;
+        justify-content: center;
+    }
+
+    nav ul li {
+        width: auto;
+        height: auto;
+        padding: 10px;
+        margin: 5px;
+    }
+
+    .contenedorX {
+        column-count: 2;
+        column-gap: 20px;
+        padding: 15px;
+    }
+
+    .columnas {
+        max-width: 100%;
+    }
+
+    .columnas img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .formulario {
+        flex-direction: column;
+    }
+
+    .formulario>div {
+        min-width: 0;
+    }
+
+    .imagen_sorteo {
+        min-height: 200px;
+    }
+
+}
+
+
+
+
+/* RESPONSIVE */
+/* Celular a continuacion */
+
+@media screen and (max-width: 480px) {
+    /* Esto afecta a la galeria y pone el carrousel */
+
+    nav ul li {
+        padding: 5px;
+        margin: 5px;
+    }
+
+    .contenedorX,
+    .contenedorX2 {
+        column-count: 1;
+        padding: 10px;
+    }
+
+    .imagenes {
+        display: none;
+    }
+
+
+    #principal5 {
+        display: flex;
+        width: 100%;
+        padding: 10px;
+        margin: 10px auto;
+        box-sizing: border-box;
+    }
+
+
+    .contenedor21 {
+        position: relative;
+        margin: 0 auto;
+        width: 100%;
+        min-width: 0;
+    }
+
+    #sig {
+        background: url('../imagen/fondo/siguiente.png');
+        background-size: contain;
+        background-repeat: no-repeat;
+        width: 21px;
+        height: 41px;
+        position: absolute;
+        right: 5px;
+        top: 40%;
+        font-size: 0px;
+        z-index: 90;
+    }
+
+    #ant {
+        background: url('../imagen/fondo/anterior.png');
+        background-size: contain;
+        background-repeat: no-repeat;
+        width: 21px;
+        height: 41px;
+        position: absolute;
+        left: 5px;
+        top: 40%;
+        font-size: 0px;
+        z-index: 90;
+    }
+
+
+    #sig,
+    #ant {
+        background-color: rgba(255, 255, 255, 0.8);
+        border-radius: 5px;
+    }
+
+    #fotosla {
+        margin: 0 auto;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #fotosla img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Ajustes footer */
+    footer div div {
+        display: block;
+        width: 100%;
+    }
+
+    footer ul {
+        padding: 10px;
+        list-style: none;
+    }
+
+    footer address {
+        overflow-wrap: break-word;
+    }
+
+
+    .albumes {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .formulario form>div:not(.form_albumes) {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .formulario div div label {
+        width: 100%;
+    }
+
+    .formulario div div input:not([type="checkbox"]),
+    .formulario select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .formulario .terminos {
+        white-space: normal;
+    }
+
+    .formulario .terminos label {
+        padding: 0;
+    }
+
+    .formulario button {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    .agradecimiento {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .agradecimiento img {
+        width: 90%;
+    }
+
+    .agradecimiento h1 {
+        font-size: 1.5rem;
+    }
+
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="./css/estilo.css">
+    <title>Lali Esposito</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Faster+One&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                 <li>
+                    <a href="discografia.html">Discografia</a>
+                </li>
+                <li>
+                    <a class="seleccionado" href="formulario.html">Contactanos</a>
+                </li>
+            </ul>
+        </nav>
+
+        <h1 class="corazon">Contactanos</h1>
+
+
+    </header>
+
+    <main>
+
+        <div class="formulario">
+            <div class="imagen_sorteo">
+                <p>Participe de nuestro concurso por 2 entradas para abril de 2027 en el Estadio Monumental</p>
+            </div>
+
+            <div>
+                <h2>Participa del sorteo para ver a Lali</h2>
+                <p>Completa el formulario y participa del sorteo para ver a Lali en 2027!!!</p>
+
+
+                <!-- <form action="https://recursos.grodriguez.com.ar/FORM/" method="post" enctype="multipart/form-data"> -->
+                <form action="gracias.html" method="get" enctype="multipart/form-data">
+                    
+                    <div>
+                        <label for="nombre">Ingrese su nombre: </label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" autocomplete="off"
+                            required>
+                    </div>
+
+                    <div>
+                        <label for="apellido">Ingrese su apellido: </label>
+                        <input type="text" id="apellido" name="apellido" placeholder="Ingrese su apellido"
+                            autocomplete="off" required>
+                    </div>
+
+                    <div>
+                        <label for="mail">Ingrese su email: </label>
+                        <input type="email" id="mail" name="mail" placeholder="Ingrese su email" autocomplete="off"
+                            required>
+                    </div>
+
+                    <div>
+                        <label for="fecha_nac">Ingrese su Fecha de nacimiento: </label>
+                        <input type="date" id="fecha_nac" name="fecha_nac" min="1926-08-05" max="2013-12-13" required>
+                    </div>
+
+                    <div>
+                        <label for="telefono">Teléfono: </label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ingrese su teléfono"
+                            autocomplete="off" required>
+                    </div>
+
+                    <div class="form_albumes">
+                        <p>¿Cuáles son tus álbumes favoritos de Lali?</p>
+                        <label for="bailar">
+                            <input type="checkbox" id="bailar" name="laliAlbumes[]" value="A bailar">
+                            A bailar
+                        </label>
+
+                        <label for="soy">
+                            <input type="checkbox" id="soy" name="laliAlbumes[]" value="Soy">
+                            Soy
+                        </label>
+
+                        <label for="brava">
+                            <input type="checkbox" id="brava" name="laliAlbumes[]" value="Brava">
+                            Brava
+                        </label>
+
+                        <label for="libra">
+                            <input type="checkbox" id="libra" name="laliAlbumes[]" value="Libra">
+                            Libra
+                        </label>
+
+                        <label for="lali">
+                            <input type="checkbox" id="lali" name="laliAlbumes[]" value="Lali">
+                            Lali
+                        </label>
+                    </div>
+
+                    <div class="form_archivo">
+                        <label for="miArchivo">Seleccione un archivo:</label>
+                        <input type="file" id="miArchivo" name="miArchivo" accept=".jpg,.jpeg,.png" required>
+                    </div>
+
+                    <div>
+                        <label for="fecha_evento">Solo puede seleccionar un día para participar del sorteo:</label>
+                        <select name="fecha_evento" id="fecha_evento" required>
+                            <option value="" selected disabled>Seleccione una fecha</option>
+                            <option value="03-04-27">Sábado 03-04-27</option>
+                            <option value="04-04-27">Domingo 04-04-27</option>
+                        </select>
+                    </div>
+
+                    <div class="terminos">
+                        <label for="condiciones">
+                            Acepto los términos y condiciones
+                            <input type="checkbox" id="condiciones" name="condiciones" value="acepto_condiciones"
+                                checked required>
+                        </label>
+
+                    </div>
+
+                    <button type="submit">Enviar</button>
+                    
+
+                </form>
+
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="personal">
+            <div>
+                
+                <ul>
+                    <li><em>Nombre:</em><strong>Lurdes Martinez</strong></li>
+                    <li>
+                        <address><a href="mailto:lurdes.martinez@davinci.edu.ar">lurdes.martinez@davinci.edu.ar</a>
+                        </address>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                
+                <ul>
+                    <li><em>Nombre:</em><strong>Alex Cruz</strong></li>
+                    <li>
+                        <address><a href="mailto:alex.cruz@davinci.edu.ar">alex.cruz@davinci.edu.ar</a></address>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+        <div>
+            <ul>
+                <li>Creado por Lurdes Martinez - Alex Cruz</li>
+                <li>Profesora Mabel Garcia</li>
+                <li>&COPY; Maquetado y Desarrollo Web 2023</li>
+                <li>Este sitio es una entrega para un TP de primer cuatrimestre de la Escuela Da Vinci.</li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+</html>
