@@ -1,6 +1,6 @@
 body {
     background-image: url('../imagen/FondoLali.jpg');
-
+    margin: 0;
 }
 
 main,
@@ -60,7 +60,7 @@ h2 {
     text-align: center;
     font-size: large;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    /*border: 1px yellow solid;*/
+    margin-top: 0;
 }
 
 h3 {
@@ -95,6 +95,7 @@ footer {
 footer ul {
     list-style: none;
     padding: 0;
+    margin: 0;
 }
 
 footer div div {
@@ -109,30 +110,14 @@ footer div div img {
     text-align: center;
 }
 
-/*
-footer div + ul{
-    display: inline-block;
-    overflow: auto;
-    border: 1px yellow solid;
-    background-color: blue;
-}*/
-
-/*
-ul li:first-child{
-    background-color: red;
-    color: green
-}*/
-
 /*Correccion del NAV*/
 
 nav {
-
     display: flex;
     align-items: center;
     text-align: center;
-    margin: 5px;
     padding: 5px;
-    /*border: 5px red solid;*/
+    margin: 0;
     justify-content: center;
 
 }
@@ -141,8 +126,8 @@ nav ul {
 
     display: flex;
     align-items: center;
-    /*display: inline-block;*/
-    /*border: green;*/
+    padding: 0;
+    margin: 0;
 }
 
 nav ul li {
@@ -161,18 +146,22 @@ nav ul li {
 }
 
 nav ul li a {
-    border: transparent 1px solid;
-    /*text-align: center;
-    align-items: center;*/
-    /*display: flex;
-    text-align: center;
-    
-    align-items: center;*/
+    background-color: #252525;
+    color: white;
+    text-decoration: none;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 8px 12px;
+    border-radius: 8px;
 }
 
-.seleccionado {
-    background-color: white;
+nav ul li a:hover {
+    background-color: purple;
 }
+
+nav ul li a.seleccionado {
+    background-color: #81254d;
+}
+
 
 /*PRUEBA2*/
 .prueba2 {
@@ -200,9 +189,8 @@ nav ul li a {
     column-rule: 2px dotted blue;
     column-gap: 50px;
     text-align: justify;
-    margin: 10px;
     padding: 30px;
-    margin-top: 0px;
+    margin: 0px 10px;
 }
 
 #principal5 {
@@ -284,6 +272,7 @@ nav ul li a {
     padding-bottom: 10px;
     text-align: center;
     justify-content: center;
+    margin-bottom: 0;
 
 }
 
@@ -575,6 +564,11 @@ iframe {
     nav ul li {
         padding: 5px;
         margin: 5px;
+    }
+
+    nav ul li a {
+        padding: 8px;
+        font-size: 14px;
     }
 
     .contenedorX,
